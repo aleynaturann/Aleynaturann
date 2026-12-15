@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Aleyna! 👋
 
-<!--
-**aleynaturann/Aleynaturann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Industrial Engineer & Business Development Specialist working at the intersection of business, technology, and AI.
 
-Here are some ideas to get you started:
+## Areas of Expertise
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI & Workflow Automation
+- Business Development & Strategy
+- Product Management
+- Data Analytics & Business Intelligence
+- Process Optimization
+- E-commerce & Seller Operations
+- Project & Stakeholder Management
+
+## Tools & Technologies
+
+SQL | Python | Google Analytics | Excel | AI Automation
+
+## Current Focus
+
+Building AI-powered solutions for complex business problems and developing hands-on technical projects.
